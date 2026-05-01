@@ -1,0 +1,1 @@
+# Nmap 7.99 scan initiated Fri May  1 12:47:27 2026 as: /usr/lib/nmap/nmap -sS -p- -T4 -oX /vagrant/results/nmap/ports_20260501_194723.xml -oN /vagrant/results/nmap/ports_20260501_194723.txt 192.168.56.0/24

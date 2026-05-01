@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Fri May  1 12:51:03 2026 as: /usr/lib/nmap/nmap -sS -p- -T4 -oX /vagrant/results/nmap/ports_20260501_195059.xml -oN /vagrant/results/nmap/ports_20260501_195059.txt 192.168.56.106 192.168.56.30 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -p- -T4 -oX /vagrant/results/nmap/ports_20260501_195059.xml -oN /vagrant/results/nmap/ports_20260501_195059.txt 192.168.56.106 192.168.56.30" start="1777654263" startstr="Fri May  1 12:51:03 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.30" addrtype="ipv4"/>
+<address addr="08:00:27:52:EB:1D" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.106" addrtype="ipv4"/>
+<address addr="08:00:27:3A:B6:28" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1777654264" endtime="1777654385"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.106" addrtype="ipv4"/>
+<address addr="08:00:27:3A:B6:28" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="filtered" count="65524">
+<extrareasons reason="no-response" count="65524" proto="tcp" ports="1-20,23-79,81-444,446-630,632-2999,3001-3305,3307-3499,3501-6696,6698-8079,8081-8180,8182-65535"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="microsoft-ds" method="table" conf="3"/></port>
+<port protocol="tcp" portid="631"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ipp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3000"><state state="closed" reason="reset" reason_ttl="64"/><service name="ppp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="mysql" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3500"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="rtmp-port" method="table" conf="3"/></port>
+<port protocol="tcp" portid="6697"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ircs-u" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http-proxy" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8181"><state state="closed" reason="reset" reason_ttl="64"/><service name="intermapper" method="table" conf="3"/></port>
+</ports>
+<times srtt="859" rttvar="247" to="100000"/>
+</host>
+<host starttime="1777654264" endtime="1777654360"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.30" addrtype="ipv4"/>
+<address addr="08:00:27:52:EB:1D" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="65499">
+<extrareasons reason="reset" count="65499" proto="tcp" ports="1-20,23-79,81-134,136-138,140-444,446-1616,1618-3305,3307-3388,3390-3699,3701-4847,4849-5984,5986-7675,7677-8008,8010-8019,8021-8026,8028-8079,8081-8180,8182-8281,8283-8382,8384-8483,8485-8584,8586-8685,8687-9199,9201-9299,9301-47000,47002-49151,49156-49175,49178-49200,49202-49237,49239-49257,49260-65535"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="135"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="msrpc" method="table" conf="3"/></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="netbios-ssn" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="microsoft-ds" method="table" conf="3"/></port>
+<port protocol="tcp" portid="1617"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="nimrod-agent" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="mysql" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3389"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ms-wbt-server" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3700"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="lrs-paging" method="table" conf="3"/></port>
+<port protocol="tcp" portid="4848"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="appserv-http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="5985"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="wsman" method="table" conf="3"/></port>
+<port protocol="tcp" portid="7676"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="imqbrokerd" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8009"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="ajp13" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8020"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="intu-ec-svcdisc" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8027"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="papachi-p2p-srv" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="http-proxy" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8181"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="intermapper" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8282"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="libelle" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8383"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="m2mservices" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8484"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="8585"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="8686"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="sun-as-jmxrmi" method="table" conf="3"/></port>
+<port protocol="tcp" portid="9200"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="wap-wsp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="9300"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="vrace" method="table" conf="3"/></port>
+<port protocol="tcp" portid="47001"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="winrm" method="table" conf="3"/></port>
+<port protocol="tcp" portid="49152"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49153"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49154"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49155"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49176"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49177"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49201"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49238"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49258"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+<port protocol="tcp" portid="49259"><state state="open" reason="syn-ack" reason_ttl="128"/></port>
+</ports>
+<times srtt="682" rttvar="162" to="100000"/>
+</host>
+<runstats><finished time="1777654385" timestr="Fri May  1 12:53:05 2026" summary="Nmap done at Fri May  1 12:53:05 2026; 2 IP addresses (2 hosts up) scanned in 121.62 seconds" elapsed="121.62" exit="success"/><hosts up="2" down="0" total="2"/>
+</runstats>
+</nmaprun>

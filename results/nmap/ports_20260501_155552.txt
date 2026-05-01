@@ -1,0 +1,90 @@
+# Nmap 7.99 scan initiated Fri May  1 08:55:57 2026 as: /usr/lib/nmap/nmap -sS -p- -T4 -oX /vagrant/results/nmap/ports_20260501_155552.xml -oN /vagrant/results/nmap/ports_20260501_155552.txt 192.168.56.0/24
+Nmap scan report for 192.168.56.2
+Host is up (0.00053s latency).
+Not shown: 65534 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+7680/tcp open  pando-pub
+MAC Address: 0A:00:27:00:00:0D (Unknown)
+
+Nmap scan report for 192.168.56.30
+Host is up (0.00064s latency).
+Not shown: 65495 closed tcp ports (reset)
+PORT      STATE SERVICE
+21/tcp    open  ftp
+22/tcp    open  ssh
+80/tcp    open  http
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+1617/tcp  open  nimrod-agent
+3306/tcp  open  mysql
+3389/tcp  open  ms-wbt-server
+3700/tcp  open  lrs-paging
+4848/tcp  open  appserv-http
+5985/tcp  open  wsman
+7676/tcp  open  imqbrokerd
+8009/tcp  open  ajp13
+8020/tcp  open  intu-ec-svcdisc
+8027/tcp  open  papachi-p2p-srv
+8080/tcp  open  http-proxy
+8181/tcp  open  intermapper
+8282/tcp  open  libelle
+8383/tcp  open  m2mservices
+8484/tcp  open  unknown
+8585/tcp  open  unknown
+8686/tcp  open  sun-as-jmxrmi
+9200/tcp  open  wap-wsp
+9300/tcp  open  vrace
+47001/tcp open  winrm
+49152/tcp open  unknown
+49153/tcp open  unknown
+49154/tcp open  unknown
+49155/tcp open  unknown
+49176/tcp open  unknown
+49177/tcp open  unknown
+49178/tcp open  unknown
+49212/tcp open  unknown
+49260/tcp open  unknown
+49261/tcp open  unknown
+49279/tcp open  unknown
+49284/tcp open  unknown
+49285/tcp open  unknown
+49286/tcp open  unknown
+MAC Address: 08:00:27:97:82:D3 (Oracle VirtualBox virtual NIC)
+
+Nmap scan report for 192.168.56.100
+Host is up (0.00034s latency).
+All 65535 scanned ports on 192.168.56.100 are in ignored states.
+Not shown: 65535 closed tcp ports (reset)
+MAC Address: 08:00:27:C7:F0:1F (Oracle VirtualBox virtual NIC)
+
+Nmap scan report for 192.168.56.104
+Host is up (0.00081s latency).
+Not shown: 65524 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+21/tcp   open   ftp
+22/tcp   open   ssh
+80/tcp   open   http
+445/tcp  open   microsoft-ds
+631/tcp  open   ipp
+3000/tcp closed ppp
+3306/tcp open   mysql
+3500/tcp open   rtmp-port
+6697/tcp open   ircs-u
+8080/tcp open   http-proxy
+8181/tcp closed intermapper
+MAC Address: 08:00:27:FC:C5:B7 (Oracle VirtualBox virtual NIC)
+
+Nmap scan report for 192.168.56.10
+Host is up (0.000041s latency).
+Not shown: 65534 filtered tcp ports (no-response)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap scan report for 192.168.56.102
+Host is up (0.000017s latency).
+Not shown: 65534 filtered tcp ports (no-response)
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+# Nmap done at Fri May  1 09:01:20 2026 -- 256 IP addresses (6 hosts up) scanned in 323.17 seconds

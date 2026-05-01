@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Fri May  1 08:53:23 2026 as: /usr/lib/nmap/nmap -sn -oX /vagrant/results/nmap/discovery_20260501_155320.xml -oN /vagrant/results/nmap/discovery_20260501_155320.txt 192.168.56.0/24 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sn -oX /vagrant/results/nmap/discovery_20260501_155320.xml -oN /vagrant/results/nmap/discovery_20260501_155320.txt 192.168.56.0/24" start="1777640003" startstr="Fri May  1 08:53:23 2026" version="7.99" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.2" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:0D" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="487" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.30" addrtype="ipv4"/>
+<address addr="08:00:27:97:82:D3" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<times srtt="422" rttvar="3786" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.100" addrtype="ipv4"/>
+<address addr="08:00:27:C7:F0:1F" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<times srtt="360" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.104" addrtype="ipv4"/>
+<address addr="08:00:27:FC:C5:B7" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<times srtt="953" rttvar="1467" to="100000"/>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="192.168.56.10" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="192.168.56.102" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<runstats><finished time="1777640007" timestr="Fri May  1 08:53:27 2026" summary="Nmap done at Fri May  1 08:53:27 2026; 256 IP addresses (6 hosts up) scanned in 3.45 seconds" elapsed="3.45" exit="success"/><hosts up="6" down="250" total="256"/>
+</runstats>
+</nmaprun>

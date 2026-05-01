@@ -1,0 +1,1010 @@
+# Nmap 7.99 scan initiated Fri May  1 12:56:23 2026 as: /usr/lib/nmap/nmap --script=vuln -sV -oX /vagrant/results/nmap/vuln_20260501_195618.xml -oN /vagrant/results/nmap/vuln_20260501_195618.txt 192.168.56.106 192.168.56.30
+Nmap scan report for 192.168.56.106
+Host is up (0.00087s latency).
+Not shown: 991 filtered tcp ports (no-response)
+PORT     STATE  SERVICE     VERSION
+21/tcp   open   ftp         ProFTPD 1.3.5
+| vulners: 
+|   cpe:/a:proftpd:proftpd:1.3.5: 
+|     	SAINT:FD1752E124A72FD3A26EEB9B315E8382	10.0	https://vulners.com/saint/SAINT:FD1752E124A72FD3A26EEB9B315E8382	*EXPLOIT*
+|     	SAINT:950EB68D408A40399926A4CCAD3CC62E	10.0	https://vulners.com/saint/SAINT:950EB68D408A40399926A4CCAD3CC62E	*EXPLOIT*
+|     	SAINT:63FB77B9136D48259E4F0D4CDA35E957	10.0	https://vulners.com/saint/SAINT:63FB77B9136D48259E4F0D4CDA35E957	*EXPLOIT*
+|     	SAINT:1B08F4664C428B180EEC9617B41D9A2C	10.0	https://vulners.com/saint/SAINT:1B08F4664C428B180EEC9617B41D9A2C	*EXPLOIT*
+|     	PROFTPD_MOD_COPY	10.0	https://vulners.com/canvas/PROFTPD_MOD_COPY	*EXPLOIT*
+|     	PACKETSTORM:162777	10.0	https://vulners.com/packetstorm/PACKETSTORM:162777	*EXPLOIT*
+|     	PACKETSTORM:132218	10.0	https://vulners.com/packetstorm/PACKETSTORM:132218	*EXPLOIT*
+|     	PACKETSTORM:131567	10.0	https://vulners.com/packetstorm/PACKETSTORM:131567	*EXPLOIT*
+|     	PACKETSTORM:131555	10.0	https://vulners.com/packetstorm/PACKETSTORM:131555	*EXPLOIT*
+|     	PACKETSTORM:131505	10.0	https://vulners.com/packetstorm/PACKETSTORM:131505	*EXPLOIT*
+|     	MSF:EXPLOIT-UNIX-FTP-PROFTPD_MODCOPY_EXEC-	10.0	https://vulners.com/metasploit/MSF:EXPLOIT-UNIX-FTP-PROFTPD_MODCOPY_EXEC-	*EXPLOIT*
+|     	EDB-ID:49908	10.0	https://vulners.com/exploitdb/EDB-ID:49908	*EXPLOIT*
+|     	EDB-ID:37262	10.0	https://vulners.com/exploitdb/EDB-ID:37262	*EXPLOIT*
+|     	CVE-2015-3306	10.0	https://vulners.com/cve/CVE-2015-3306
+|     	BC7F9971-F233-5C1A-AA5E-DAA7587C7DED	10.0	https://vulners.com/githubexploit/BC7F9971-F233-5C1A-AA5E-DAA7587C7DED	*EXPLOIT*
+|     	1EEE27D9-DFF4-517B-9EAB-CCDECA6EF254	10.0	https://vulners.com/githubexploit/1EEE27D9-DFF4-517B-9EAB-CCDECA6EF254	*EXPLOIT*
+|     	1337DAY-ID-36298	10.0	https://vulners.com/zdt/1337DAY-ID-36298	*EXPLOIT*
+|     	1337DAY-ID-23720	10.0	https://vulners.com/zdt/1337DAY-ID-23720	*EXPLOIT*
+|     	1337DAY-ID-23544	10.0	https://vulners.com/zdt/1337DAY-ID-23544	*EXPLOIT*
+|     	0D531276-4E46-5C77-95C9-278B5AD82984	10.0	https://vulners.com/githubexploit/0D531276-4E46-5C77-95C9-278B5AD82984	*EXPLOIT*
+|     	CVE-2024-48651	7.5	https://vulners.com/cve/CVE-2024-48651
+|     	CVE-2023-51713	7.5	https://vulners.com/cve/CVE-2023-51713
+|     	CVE-2021-46854	7.5	https://vulners.com/cve/CVE-2021-46854
+|     	CVE-2020-9272	7.5	https://vulners.com/cve/CVE-2020-9272
+|     	CVE-2019-19272	7.5	https://vulners.com/cve/CVE-2019-19272
+|     	CVE-2019-19271	7.5	https://vulners.com/cve/CVE-2019-19271
+|     	CVE-2019-19270	7.5	https://vulners.com/cve/CVE-2019-19270
+|     	CVE-2019-18217	7.5	https://vulners.com/cve/CVE-2019-18217
+|     	CVE-2016-3125	7.5	https://vulners.com/cve/CVE-2016-3125
+|     	CNVD-2020-14677	7.5	https://vulners.com/cnvd/CNVD-2020-14677
+|     	CNVD-2019-44557	7.5	https://vulners.com/cnvd/CNVD-2019-44557
+|     	FD2E0EBA-ED84-5304-8862-84BCDEB2F288	5.9	https://vulners.com/githubexploit/FD2E0EBA-ED84-5304-8862-84BCDEB2F288	*EXPLOIT*
+|     	CVE-2023-48795	5.9	https://vulners.com/cve/CVE-2023-48795
+|     	721F040C-37BC-59E1-9433-01A2EAC2E755	5.9	https://vulners.com/githubexploit/721F040C-37BC-59E1-9433-01A2EAC2E755	*EXPLOIT*
+|     	CVE-2017-7418	5.5	https://vulners.com/cve/CVE-2017-7418
+|     	SSV:61050	5.0	https://vulners.com/seebug/SSV:61050	*EXPLOIT*
+|_    	CVE-2013-4359	5.0	https://vulners.com/cve/CVE-2013-4359
+22/tcp   open   ssh         OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13 (Ubuntu Linux; protocol 2.0)
+80/tcp   open   http        Apache httpd 2.4.7
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-sql-injection: ERROR: Script execution failed (use -d to debug)
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+| http-enum: 
+|   /: Root directory w/ listing on 'apache/2.4.7 (ubuntu)'
+|   /phpmyadmin/: phpMyAdmin
+|_  /uploads/: Potentially interesting directory w/ listing on 'apache/2.4.7 (ubuntu)'
+| http-csrf: 
+| Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.56.106
+|   Found the following possible CSRF vulnerabilities: 
+|     
+|     Path: http://192.168.56.106:80/drupal/
+|     Form id: user-login-form
+|     Form action: /drupal/?q=node&destination=node
+|     
+|     Path: http://192.168.56.106:80/payroll_app.php
+|     Form id: 
+|     Form action: 
+|     
+|     Path: http://192.168.56.106:80/chat/
+|     Form id: name
+|     Form action: index.php
+|     
+|     Path: http://192.168.56.106:80/drupal/?q=user/register
+|     Form id: user-register-form
+|     Form action: /drupal/?q=user/register
+|     
+|     Path: http://192.168.56.106:80/drupal/?q=node/1
+|     Form id: user-login-form
+|     Form action: /drupal/?q=node/1&destination=node/1
+|     
+|     Path: http://192.168.56.106:80/drupal/?q=user/password
+|     Form id: user-pass
+|     Form action: /drupal/?q=user/password
+|     
+|     Path: http://192.168.56.106:80/drupal/?q=node&amp;destination=node
+|     Form id: user-login-form
+|     Form action: /drupal/?q=node&destination=node%3Famp%253Bdestination%3Dnode
+|     
+|     Path: http://192.168.56.106:80/drupal/?q=node/2
+|     Form id: user-login-form
+|_    Form action: /drupal/?q=node/2&destination=node/2
+445/tcp  open   netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+631/tcp  open   ipp         CUPS 1.7
+| http-slowloris-check: 
+|   VULNERABLE:
+|   Slowloris DOS attack
+|     State: LIKELY VULNERABLE
+|     IDs:  CVE:CVE-2007-6750
+|       Slowloris tries to keep many connections to the target web server open and hold
+|       them open as long as possible.  It accomplishes this by opening connections to
+|       the target web server and sending a partial request. By doing so, it starves
+|       the http server's resources causing Denial Of Service.
+|       
+|     Disclosure date: 2009-09-17
+|     References:
+|       http://ha.ckers.org/slowloris/
+|_      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750
+| vulners: 
+|   cpe:/a:apple:cups:1.7: 
+|     	CVE-2014-5031	5.0	https://vulners.com/cve/CVE-2014-5031
+|     	CVE-2014-2856	4.3	https://vulners.com/cve/CVE-2014-2856
+|     	CVE-2014-5030	1.9	https://vulners.com/cve/CVE-2014-5030
+|     	CVE-2014-3537	1.2	https://vulners.com/cve/CVE-2014-3537
+|_    	CVE-2013-6891	1.2	https://vulners.com/cve/CVE-2013-6891
+|_http-server-header: CUPS/1.7 IPP/2.1
+| http-enum: 
+|   /admin.php: Possible admin folder
+|   /admin/: Possible admin folder
+|   /admin/admin/: Possible admin folder
+|   /administrator/: Possible admin folder
+|   /adminarea/: Possible admin folder
+|   /adminLogin/: Possible admin folder
+|   /admin_area/: Possible admin folder
+|   /administratorlogin/: Possible admin folder
+|   /admin/account.php: Possible admin folder
+|   /admin/index.php: Possible admin folder
+|   /admin/login.php: Possible admin folder
+|   /admin/admin.php: Possible admin folder
+|   /admin_area/admin.php: Possible admin folder
+|   /admin_area/login.php: Possible admin folder
+|   /admin/index.html: Possible admin folder
+|   /admin/login.html: Possible admin folder
+|   /admin/admin.html: Possible admin folder
+|   /admin_area/index.php: Possible admin folder
+|   /admin/home.php: Possible admin folder
+|   /admin_area/login.html: Possible admin folder
+|   /admin_area/index.html: Possible admin folder
+|   /admin/controlpanel.php: Possible admin folder
+|   /admincp/: Possible admin folder
+|   /admincp/index.asp: Possible admin folder
+|   /admincp/index.html: Possible admin folder
+|   /admincp/login.php: Possible admin folder
+|   /admin/account.html: Possible admin folder
+|   /adminpanel.html: Possible admin folder
+|   /admin/admin_login.html: Possible admin folder
+|   /admin_login.html: Possible admin folder
+|   /admin/cp.php: Possible admin folder
+|   /administrator/index.php: Possible admin folder
+|   /administrator/login.php: Possible admin folder
+|   /admin/admin_login.php: Possible admin folder
+|   /admin_login.php: Possible admin folder
+|   /administrator/account.php: Possible admin folder
+|   /administrator.php: Possible admin folder
+|   /admin_area/admin.html: Possible admin folder
+|   /admin/admin-login.php: Possible admin folder
+|   /admin-login.php: Possible admin folder
+|   /admin/home.html: Possible admin folder
+|   /admin/admin-login.html: Possible admin folder
+|   /admin-login.html: Possible admin folder
+|   /admincontrol.php: Possible admin folder
+|   /admin/adminLogin.html: Possible admin folder
+|   /adminLogin.html: Possible admin folder
+|   /adminarea/index.html: Possible admin folder
+|   /adminarea/admin.html: Possible admin folder
+|   /admin/controlpanel.html: Possible admin folder
+|   /admin.html: Possible admin folder
+|   /admin/cp.html: Possible admin folder
+|   /adminpanel.php: Possible admin folder
+|   /administrator/index.html: Possible admin folder
+|   /administrator/login.html: Possible admin folder
+|   /administrator/account.html: Possible admin folder
+|   /administrator.html: Possible admin folder
+|   /adminarea/login.html: Possible admin folder
+|   /admincontrol/login.html: Possible admin folder
+|   /admincontrol.html: Possible admin folder
+|   /adminLogin.php: Possible admin folder
+|   /admin/adminLogin.php: Possible admin folder
+|   /adminarea/index.php: Possible admin folder
+|   /adminarea/admin.php: Possible admin folder
+|   /adminarea/login.php: Possible admin folder
+|   /admincontrol/login.php: Possible admin folder
+|   /admin2.php: Possible admin folder
+|   /admin2/login.php: Possible admin folder
+|   /admin2/index.php: Possible admin folder
+|   /administratorlogin.php: Possible admin folder
+|   /admin/account.cfm: Possible admin folder
+|   /admin/index.cfm: Possible admin folder
+|   /admin/login.cfm: Possible admin folder
+|   /admin/admin.cfm: Possible admin folder
+|   /admin.cfm: Possible admin folder
+|   /admin/admin_login.cfm: Possible admin folder
+|   /admin_login.cfm: Possible admin folder
+|   /adminpanel.cfm: Possible admin folder
+|   /admin/controlpanel.cfm: Possible admin folder
+|   /admincontrol.cfm: Possible admin folder
+|   /admin/cp.cfm: Possible admin folder
+|   /admincp/index.cfm: Possible admin folder
+|   /admincp/login.cfm: Possible admin folder
+|   /admin_area/admin.cfm: Possible admin folder
+|   /admin_area/login.cfm: Possible admin folder
+|   /administrator/login.cfm: Possible admin folder
+|   /administratorlogin.cfm: Possible admin folder
+|   /administrator.cfm: Possible admin folder
+|   /administrator/account.cfm: Possible admin folder
+|   /adminLogin.cfm: Possible admin folder
+|   /admin2/index.cfm: Possible admin folder
+|   /admin_area/index.cfm: Possible admin folder
+|   /admin2/login.cfm: Possible admin folder
+|   /admincontrol/login.cfm: Possible admin folder
+|   /administrator/index.cfm: Possible admin folder
+|   /adminarea/login.cfm: Possible admin folder
+|   /adminarea/admin.cfm: Possible admin folder
+|   /adminarea/index.cfm: Possible admin folder
+|   /admin/adminLogin.cfm: Possible admin folder
+|   /admin-login.cfm: Possible admin folder
+|   /admin/admin-login.cfm: Possible admin folder
+|   /admin/home.cfm: Possible admin folder
+|   /admin/account.asp: Possible admin folder
+|   /admin/index.asp: Possible admin folder
+|   /admin/login.asp: Possible admin folder
+|   /admin/admin.asp: Possible admin folder
+|   /admin_area/admin.asp: Possible admin folder
+|   /admin_area/login.asp: Possible admin folder
+|   /admin_area/index.asp: Possible admin folder
+|   /admin/home.asp: Possible admin folder
+|   /admin/controlpanel.asp: Possible admin folder
+|   /admin.asp: Possible admin folder
+|   /admin/admin-login.asp: Possible admin folder
+|   /admin-login.asp: Possible admin folder
+|   /admin/cp.asp: Possible admin folder
+|   /administrator/account.asp: Possible admin folder
+|   /administrator.asp: Possible admin folder
+|   /administrator/login.asp: Possible admin folder
+|   /admincp/login.asp: Possible admin folder
+|   /admincontrol.asp: Possible admin folder
+|   /adminpanel.asp: Possible admin folder
+|   /admin/admin_login.asp: Possible admin folder
+|   /admin_login.asp: Possible admin folder
+|   /adminLogin.asp: Possible admin folder
+|   /admin/adminLogin.asp: Possible admin folder
+|   /adminarea/index.asp: Possible admin folder
+|   /adminarea/admin.asp: Possible admin folder
+|   /adminarea/login.asp: Possible admin folder
+|   /administrator/index.asp: Possible admin folder
+|   /admincontrol/login.asp: Possible admin folder
+|   /admin2.asp: Possible admin folder
+|   /admin2/login.asp: Possible admin folder
+|   /admin2/index.asp: Possible admin folder
+|   /administratorlogin.asp: Possible admin folder
+|   /admin/account.aspx: Possible admin folder
+|   /admin/index.aspx: Possible admin folder
+|   /admin/login.aspx: Possible admin folder
+|   /admin/admin.aspx: Possible admin folder
+|   /admin_area/admin.aspx: Possible admin folder
+|   /admin_area/login.aspx: Possible admin folder
+|   /admin_area/index.aspx: Possible admin folder
+|   /admin/home.aspx: Possible admin folder
+|   /admin/controlpanel.aspx: Possible admin folder
+|   /admin.aspx: Possible admin folder
+|   /admin/admin-login.aspx: Possible admin folder
+|   /admin-login.aspx: Possible admin folder
+|   /admin/cp.aspx: Possible admin folder
+|   /administrator/account.aspx: Possible admin folder
+|   /administrator.aspx: Possible admin folder
+|   /administrator/login.aspx: Possible admin folder
+|   /admincp/index.aspx: Possible admin folder
+|   /admincp/login.aspx: Possible admin folder
+|   /admincontrol.aspx: Possible admin folder
+|   /adminpanel.aspx: Possible admin folder
+|   /admin/admin_login.aspx: Possible admin folder
+|   /admin_login.aspx: Possible admin folder
+|   /adminLogin.aspx: Possible admin folder
+|   /admin/adminLogin.aspx: Possible admin folder
+|   /adminarea/index.aspx: Possible admin folder
+|   /adminarea/admin.aspx: Possible admin folder
+|   /adminarea/login.aspx: Possible admin folder
+|   /administrator/index.aspx: Possible admin folder
+|   /admincontrol/login.aspx: Possible admin folder
+|   /admin2.aspx: Possible admin folder
+|   /admin2/login.aspx: Possible admin folder
+|   /admin2/index.aspx: Possible admin folder
+|   /administratorlogin.aspx: Possible admin folder
+|   /admin/index.jsp: Possible admin folder
+|   /admin/login.jsp: Possible admin folder
+|   /admin/admin.jsp: Possible admin folder
+|   /admin_area/admin.jsp: Possible admin folder
+|   /admin_area/login.jsp: Possible admin folder
+|   /admin_area/index.jsp: Possible admin folder
+|   /admin/home.jsp: Possible admin folder
+|   /admin/controlpanel.jsp: Possible admin folder
+|   /admin.jsp: Possible admin folder
+|   /admin/admin-login.jsp: Possible admin folder
+|   /admin-login.jsp: Possible admin folder
+|   /admin/cp.jsp: Possible admin folder
+|   /administrator/account.jsp: Possible admin folder
+|   /administrator.jsp: Possible admin folder
+|   /administrator/login.jsp: Possible admin folder
+|   /admincp/index.jsp: Possible admin folder
+|   /admincp/login.jsp: Possible admin folder
+|   /admincontrol.jsp: Possible admin folder
+|   /admin/account.jsp: Possible admin folder
+|   /adminpanel.jsp: Possible admin folder
+|   /admin/admin_login.jsp: Possible admin folder
+|   /admin_login.jsp: Possible admin folder
+|   /adminLogin.jsp: Possible admin folder
+|   /admin/adminLogin.jsp: Possible admin folder
+|   /adminarea/index.jsp: Possible admin folder
+|   /adminarea/admin.jsp: Possible admin folder
+|   /adminarea/login.jsp: Possible admin folder
+|   /administrator/index.jsp: Possible admin folder
+|   /admincontrol/login.jsp: Possible admin folder
+|   /admin2.jsp: Possible admin folder
+|   /admin2/login.jsp: Possible admin folder
+|   /admin2/index.jsp: Possible admin folder
+|   /administratorlogin.jsp: Possible admin folder
+|   /admin1.php: Possible admin folder
+|   /administr8.asp: Possible admin folder
+|   /administr8.php: Possible admin folder
+|   /administr8.jsp: Possible admin folder
+|   /administr8.aspx: Possible admin folder
+|   /administr8.cfm: Possible admin folder
+|   /administr8/: Possible admin folder
+|   /administer/: Possible admin folder
+|   /administracao.php: Possible admin folder
+|   /administracao.asp: Possible admin folder
+|   /administracao.aspx: Possible admin folder
+|   /administracao.cfm: Possible admin folder
+|   /administracao.jsp: Possible admin folder
+|   /administracion.php: Possible admin folder
+|   /administracion.asp: Possible admin folder
+|   /administracion.aspx: Possible admin folder
+|   /administracion.jsp: Possible admin folder
+|   /administracion.cfm: Possible admin folder
+|   /administrators/: Possible admin folder
+|   /adminpro/: Possible admin folder
+|   /admins/: Possible admin folder
+|   /admins.cfm: Possible admin folder
+|   /admins.php: Possible admin folder
+|   /admins.jsp: Possible admin folder
+|   /admins.asp: Possible admin folder
+|   /admins.aspx: Possible admin folder
+|   /administracion-sistema/: Possible admin folder
+|   /admin108/: Possible admin folder
+|   /admin_cp.asp: Possible admin folder
+|   /admin/backup/: Possible backup
+|   /admin/download/backup.sql: Possible database backup
+|   /robots.txt: Robots file
+|   /admin/upload.php: Admin File Upload
+|   /admin/CiscoAdmin.jhtml: Cisco Collaboration Server
+|   /admin-console/: JBoss Console
+|   /admin4.nsf: Lotus Domino
+|   /admin5.nsf: Lotus Domino
+|   /admin.nsf: Lotus Domino
+|   /administrator/wp-login.php: Wordpress login page.
+|   /admin/libraries/ajaxfilemanager/ajaxfilemanager.php: Log1 CMS
+|   /admin/view/javascript/fckeditor/editor/filemanager/connectors/test.html: OpenCart/FCKeditor File upload
+|   /admin/includes/tiny_mce/plugins/tinybrowser/upload.php: CompactCMS or B-Hind CMS/FCKeditor File upload
+|   /admin/includes/FCKeditor/editor/filemanager/upload/test.html: ASP Simple Blog / FCKeditor File Upload
+|   /admin/jscript/upload.php: Lizard Cart/Remote File upload
+|   /admin/jscript/upload.html: Lizard Cart/Remote File upload
+|   /admin/jscript/upload.pl: Lizard Cart/Remote File upload
+|   /admin/jscript/upload.asp: Lizard Cart/Remote File upload
+|   /admin/environment.xml: Moodle files
+|   /classes/: Potentially interesting folder
+|   /es/: Potentially interesting folder
+|   /helpdesk/: Potentially interesting folder
+|   /help/: Potentially interesting folder
+|_  /printers/: Potentially interesting folder
+3000/tcp closed ppp
+3306/tcp open   mysql       MySQL (unauthorized)
+8080/tcp open   http        Jetty 8.1.7.v20120910
+| http-csrf: 
+| Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.56.106
+|   Found the following possible CSRF vulnerabilities: 
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/login.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: loginform
+|     Form action: /continuum/security/login_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/login.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: loginform
+|     Form action: /continuum/security/login_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/login.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: loginform
+|     Form action: /continuum/security/login_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/register.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: registerform
+|     Form action: /continuum/security/register_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/login.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: loginform
+|     Form action: /continuum/security/login_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/login_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: loginform
+|     Form action: /continuum/security/login_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/passwordReset.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: passwordresetform
+|     Form action: /continuum/security/passwordReset_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/register_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: registerform
+|     Form action: /continuum/security/register_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     
+|     Path: http://192.168.56.106:8080/continuum/security/passwordReset_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|     Form id: passwordresetform
+|_    Form action: /continuum/security/passwordReset_submit.action;jsessionid=174do5hh9fnk7i1ocsjxdu17h
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-server-header: Jetty(8.1.7.v20120910)
+| http-slowloris-check: 
+|   VULNERABLE:
+|   Slowloris DOS attack
+|     State: LIKELY VULNERABLE
+|     IDs:  CVE:CVE-2007-6750
+|       Slowloris tries to keep many connections to the target web server open and hold
+|       them open as long as possible.  It accomplishes this by opening connections to
+|       the target web server and sending a partial request. By doing so, it starves
+|       the http server's resources causing Denial Of Service.
+|       
+|     Disclosure date: 2009-09-17
+|     References:
+|       http://ha.ckers.org/slowloris/
+|_      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750
+8181/tcp closed intermapper
+MAC Address: 08:00:27:3A:B6:28 (Oracle VirtualBox virtual NIC)
+Service Info: Hosts: 127.0.1.1, UBUNTU; OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Host script results:
+|_smb-vuln-ms10-054: false
+|_smb-vuln-ms10-061: false
+| smb-vuln-regsvc-dos: 
+|   VULNERABLE:
+|   Service regsvc in Microsoft Windows systems vulnerable to denial of service
+|     State: VULNERABLE
+|       The service regsvc in Microsoft Windows 2000 systems is vulnerable to denial of service caused by a null deference
+|       pointer. This script will crash the service if it is vulnerable. This vulnerability was discovered by Ron Bowes
+|       while working on smb-enum-sessions.
+|_          
+
+Nmap scan report for 192.168.56.30
+Host is up (0.00065s latency).
+Not shown: 979 closed tcp ports (reset)
+PORT      STATE SERVICE              VERSION
+21/tcp    open  ftp                  Microsoft ftpd
+22/tcp    open  ssh                  OpenSSH 7.1 (protocol 2.0)
+| vulners: 
+|   OpenSSH 7.1: 
+|     	PACKETSTORM:173661	9.8	https://vulners.com/packetstorm/PACKETSTORM:173661	*EXPLOIT*
+|     	PACKETSTORM:140070	7.8	https://vulners.com/packetstorm/PACKETSTORM:140070	*EXPLOIT*
+|     	EXPLOITPACK:5BCA798C6BA71FAE29334297EC0B6A09	7.8	https://vulners.com/exploitpack/EXPLOITPACK:5BCA798C6BA71FAE29334297EC0B6A09	*EXPLOIT*
+|     	EDB-ID:40888	7.8	https://vulners.com/exploitdb/EDB-ID:40888	*EXPLOIT*
+|     	CNVD-2016-12684	7.8	https://vulners.com/cnvd/CNVD-2016-12684
+|     	CNVD-2016-06210	7.8	https://vulners.com/cnvd/CNVD-2016-06210
+|     	312165E3-7FD9-5769-BDA3-4129BE9114D6	7.8	https://vulners.com/githubexploit/312165E3-7FD9-5769-BDA3-4129BE9114D6	*EXPLOIT*
+|     	1337DAY-ID-26494	7.8	https://vulners.com/zdt/1337DAY-ID-26494	*EXPLOIT*
+|     	SSV:92579	7.5	https://vulners.com/seebug/SSV:92579	*EXPLOIT*
+|     	CNVD-2018-04393	7.5	https://vulners.com/cnvd/CNVD-2018-04393
+|     	CNVD-2016-12688	7.5	https://vulners.com/cnvd/CNVD-2016-12688
+|     	CF52FA19-B5DB-5D14-B50F-2411851976E2	7.5	https://vulners.com/githubexploit/CF52FA19-B5DB-5D14-B50F-2411851976E2	*EXPLOIT*
+|     	1337DAY-ID-26576	7.5	https://vulners.com/zdt/1337DAY-ID-26576	*EXPLOIT*
+|     	SSV:92582	7.2	https://vulners.com/seebug/SSV:92582	*EXPLOIT*
+|     	CNVD-2016-12687	7.0	https://vulners.com/cnvd/CNVD-2016-12687
+|     	SSV:92580	6.9	https://vulners.com/seebug/SSV:92580	*EXPLOIT*
+|     	1337DAY-ID-26577	6.9	https://vulners.com/zdt/1337DAY-ID-26577	*EXPLOIT*
+|     	CNVD-2016-12686	5.5	https://vulners.com/cnvd/CNVD-2016-12686
+|     	CNVD-2017-36017	5.3	https://vulners.com/cnvd/CNVD-2017-36017
+|     	SSV:92581	2.1	https://vulners.com/seebug/SSV:92581	*EXPLOIT*
+|_    	PACKETSTORM:140261	0.0	https://vulners.com/packetstorm/PACKETSTORM:140261	*EXPLOIT*
+80/tcp    open  http                 Microsoft IIS httpd 7.5
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-server-header: Microsoft-IIS/7.5
+| http-slowloris-check: 
+|   VULNERABLE:
+|   Slowloris DOS attack
+|     State: LIKELY VULNERABLE
+|     IDs:  CVE:CVE-2007-6750
+|       Slowloris tries to keep many connections to the target web server open and hold
+|       them open as long as possible.  It accomplishes this by opening connections to
+|       the target web server and sending a partial request. By doing so, it starves
+|       the http server's resources causing Denial Of Service.
+|       
+|     Disclosure date: 2009-09-17
+|     References:
+|       http://ha.ckers.org/slowloris/
+|_      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750
+| vulners: 
+|   cpe:/a:microsoft:internet_information_services:7.5: 
+|     	PACKETSTORM:180580	10.0	https://vulners.com/packetstorm/PACKETSTORM:180580	*EXPLOIT*
+|     	MSF:AUXILIARY-DOS-WINDOWS-FTP-IIS75_FTPD_IAC_BOF-	10.0	https://vulners.com/metasploit/MSF:AUXILIARY-DOS-WINDOWS-FTP-IIS75_FTPD_IAC_BOF-	*EXPLOIT*
+|     	CVE-2010-3972	10.0	https://vulners.com/cve/CVE-2010-3972
+|     	SSV:20122	9.3	https://vulners.com/seebug/SSV:20122	*EXPLOIT*
+|     	CVE-2010-2730	9.3	https://vulners.com/cve/CVE-2010-2730
+|     	SSV:20121	4.3	https://vulners.com/seebug/SSV:20121	*EXPLOIT*
+|     	PACKETSTORM:180584	4.3	https://vulners.com/packetstorm/PACKETSTORM:180584	*EXPLOIT*
+|     	MSF:AUXILIARY-DOS-WINDOWS-HTTP-MS10_065_II6_ASP_DOS-	4.3	https://vulners.com/metasploit/MSF:AUXILIARY-DOS-WINDOWS-HTTP-MS10_065_II6_ASP_DOS-	*EXPLOIT*
+|_    	CVE-2010-1899	4.3	https://vulners.com/cve/CVE-2010-1899
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+135/tcp   open  msrpc                Microsoft Windows RPC
+139/tcp   open  netbios-ssn          Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds         Microsoft Windows Server 2008 R2 - 2012 microsoft-ds
+3306/tcp  open  mysql                MySQL 5.5.20-log
+| vulners: 
+|   cpe:/a:mysql:mysql:5.5.20-log: 
+|_    	CVE-2017-15945	7.8	https://vulners.com/cve/CVE-2017-15945
+3389/tcp  open  tcpwrapped
+|_ssl-ccs-injection: No reply from server (TIMEOUT)
+4848/tcp  open  ssl/http             Oracle Glassfish Application Server
+|_http-server-header: GlassFish Server Open Source Edition  4.0 
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+| http-enum: 
+|   /blog/: Blog
+|   /weblog/: Blog
+|   /weblogs/: Blog
+|   /wordpress/: Blog
+|   /wiki/: Wiki
+|   /mediawiki/: Wiki
+|   /wiki/Main_Page: Wiki
+|   /tikiwiki/: Tikiwiki
+|   /cgi-bin/mj_wwwusr: Majordomo2 Mailing List
+|   /majordomo/mj_wwwusr: Majordomo2 Mailing List
+|   /j2ee/examples/servlets/: Oracle j2ee examples
+|   /j2ee/examples/jsp/: Oracle j2ee examples
+|   /dsc/: Trend Micro Data Loss Prevention Virtual Appliance
+|   /reg_1.htm: Polycom IP phone
+|   /adr.htm: Snom IP Phone
+|   /line_login.htm?l=1: Snom IP Phone
+|   /tbook.csv: Snom IP Phone
+|   /globalSIPsettings.html: Aastra IP Phone
+|   /SIPsettingsLine1.html: Aastra IP Phone
+|   /websvn/: WEBSVN Repository
+|   /repos/: Possible code repository
+|   /repo/: Possible code repository
+|   /svn/: Possible code repository
+|   /cvs/: Possible code repository
+|   /login.stm: Belkin G Wireless Router
+|   /tools_admin.php: D-Link DIR-300
+|   /bsc_lan.php: D-Link DIR-300, DIR-320, DIR-615 revD
+|   /Manage.tri: Linksys WRT54G2
+|   //system.html: CMNC-200 IP Camera
+|   /main_configure.cgi: Intellinet IP Camera
+|   /OvCgi/Toolbar.exe: HP OpenView Network Node Manager
+|   /frontend/x3/: CPanel
+|   /awstatstotals/awstatstotals.php: AWStats Totals
+|   /awstats/awstatstotals.php: AWStats Totals
+|   /awstatstotals.php: AWStats Totals
+|   /awstats/index.php: AWStats Totals
+|   /awstatstotals/index.php: AWStats Totals
+|   /egroupware/: eGroupware
+|   /calendar/cal_search.php: ExtCalendar
+|   /cal_search.php: ExtCalendar
+|   /a_viewusers.php: Andys PHP Knowledgebase
+|   /aphpkb/: Andys PHP Knowledgebase
+|   /webedition/we/include/we_modules/: Web Edition
+|   /webedition/: Web Edition
+|   /Examples/: Possible documentation files
+|   /LightNEasy.php?do=login: LightNEasy
+|   /channel_detail.php: DzTube
+|   /cgi-bin/vcs: Mitel Audio and Web Conferencing (AWC)
+|   /ocsreports/: OCS Inventory
+|   /vbseo.php: vBSEO
+|   /forum/: Forum
+|   /forums/: Forum
+|   /smf/: Forum
+|   /phpbb/: Forum
+|   /manager/: Possible admin folder
+|   /admin.php: Possible admin folder
+|   /admin/: Possible admin folder
+|   /admin/admin/: Possible admin folder
+|   /administrator/: Possible admin folder
+|   /moderator/: Possible admin folder
+|   /webadmin/: Possible admin folder
+|   /adminarea/: Possible admin folder
+|   /bb-admin/: Possible admin folder
+|   /adminLogin/: Possible admin folder
+|   /admin_area/: Possible admin folder
+|   /panel-administracion/: Possible admin folder
+|   /instadmin/: Possible admin folder
+|   /memberadmin/: Possible admin folder
+|   /administratorlogin/: Possible admin folder
+|   /adm/: Possible admin folder
+|   /admin/account.php: Possible admin folder
+|   /admin/index.php: Possible admin folder
+|   /admin/login.php: Possible admin folder
+|   /admin/admin.php: Possible admin folder
+|   /joomla/administrator: Possible admin folder
+|   /login.php: Possible admin folder
+|   /admin_area/admin.php: Possible admin folder
+|   /admin_area/login.php: Possible admin folder
+|   /siteadmin/login.php: Possible admin folder
+|   /siteadmin/index.php: Possible admin folder
+|   /siteadmin/login.html: Possible admin folder
+|   /admin/index.html: Possible admin folder
+|   /admin/login.html: Possible admin folder
+|   /admin/admin.html: Possible admin folder
+|   /admin_area/index.php: Possible admin folder
+|   /bb-admin/index.php: Possible admin folder
+|   /bb-admin/login.php: Possible admin folder
+|   /bb-admin/admin.php: Possible admin folder
+|   /admin/home.php: Possible admin folder
+|   /admin_area/login.html: Possible admin folder
+|   /admin_area/index.html: Possible admin folder
+|   /admin/controlpanel.php: Possible admin folder
+|   /admincp/: Possible admin folder
+|   /admincp/index.asp: Possible admin folder
+|   /admincp/index.html: Possible admin folder
+|   /admincp/login.php: Possible admin folder
+|   /admin/account.html: Possible admin folder
+|   /adminpanel.html: Possible admin folder
+|   /webadmin.html: Possible admin folder
+|   /webadmin/index.html: Possible admin folder
+|   /webadmin/admin.html: Possible admin folder
+|   /webadmin/login.html: Possible admin folder
+|   /admin/admin_login.html: Possible admin folder
+|   /admin_login.html: Possible admin folder
+|   /panel-administracion/login.html: Possible admin folder
+|   /admin/cp.php: Possible admin folder
+|   /cp.php: Possible admin folder
+|   /administrator/index.php: Possible admin folder
+|   /administrator/login.php: Possible admin folder
+|   /nsw/admin/login.php: Possible admin folder
+|   /webadmin/login.php: Possible admin folder
+|   /admin/admin_login.php: Possible admin folder
+|   /admin_login.php: Possible admin folder
+|   /administrator/account.php: Possible admin folder
+|   /administrator.php: Possible admin folder
+|   /admin_area/admin.html: Possible admin folder
+|   /pages/admin/admin-login.php: Possible admin folder
+|   /admin/admin-login.php: Possible admin folder
+|   /admin-login.php: Possible admin folder
+|   /bb-admin/index.html: Possible admin folder
+|   /bb-admin/login.html: Possible admin folder
+|   /bb-admin/admin.html: Possible admin folder
+|   /admin/home.html: Possible admin folder
+|   /modelsearch/login.php: Possible admin folder
+|   /moderator.php: Possible admin folder
+|   /moderator/login.php: Possible admin folder
+|   /moderator/admin.php: Possible admin folder
+|   /account.php: Possible admin folder
+|   /pages/admin/admin-login.html: Possible admin folder
+|   /admin/admin-login.html: Possible admin folder
+|   /admin-login.html: Possible admin folder
+|   /controlpanel.php: Possible admin folder
+|   /admincontrol.php: Possible admin folder
+|   /admin/adminLogin.html: Possible admin folder
+|   /adminLogin.html: Possible admin folder
+|   /home.html: Possible admin folder
+|   /rcjakar/admin/login.php: Possible admin folder
+|   /adminarea/index.html: Possible admin folder
+|   /adminarea/admin.html: Possible admin folder
+|   /webadmin.php: Possible admin folder
+|   /webadmin/index.php: Possible admin folder
+|   /webadmin/admin.php: Possible admin folder
+|   /admin/controlpanel.html: Possible admin folder
+|   /admin.html: Possible admin folder
+|   /admin/cp.html: Possible admin folder
+|   /cp.html: Possible admin folder
+|   /adminpanel.php: Possible admin folder
+|   /moderator.html: Possible admin folder
+|   /administrator/index.html: Possible admin folder
+|   /administrator/login.html: Possible admin folder
+|   /user.html: Possible admin folder
+|   /administrator/account.html: Possible admin folder
+|   /administrator.html: Possible admin folder
+|   /login.html: Possible admin folder
+|   /modelsearch/login.html: Possible admin folder
+|   /moderator/login.html: Possible admin folder
+|   /adminarea/login.html: Possible admin folder
+|   /panel-administracion/index.html: Possible admin folder
+|   /panel-administracion/admin.html: Possible admin folder
+|   /modelsearch/index.html: Possible admin folder
+|   /modelsearch/admin.html: Possible admin folder
+|   /admincontrol/login.html: Possible admin folder
+|   /adm/index.html: Possible admin folder
+|   /adm.html: Possible admin folder
+|   /moderator/admin.html: Possible admin folder
+|   /user.php: Possible admin folder
+|   /account.html: Possible admin folder
+|   /controlpanel.html: Possible admin folder
+|   /admincontrol.html: Possible admin folder
+|   /panel-administracion/login.php: Possible admin folder
+|   /wp-login.php: Possible admin folder
+|   /wp-json: Possible admin folder
+|   /adminLogin.php: Possible admin folder
+|   /admin/adminLogin.php: Possible admin folder
+|   /adminarea/index.php: Possible admin folder
+|   /adminarea/admin.php: Possible admin folder
+|   /adminarea/login.php: Possible admin folder
+|   /panel-administracion/index.php: Possible admin folder
+|   /panel-administracion/admin.php: Possible admin folder
+|   /modelsearch/index.php: Possible admin folder
+|   /modelsearch/admin.php: Possible admin folder
+|   /admincontrol/login.php: Possible admin folder
+|   /adm/admloginuser.php: Possible admin folder
+|   /admloginuser.php: Possible admin folder
+|   /admin2.php: Possible admin folder
+|   /admin2/login.php: Possible admin folder
+|   /admin2/index.php: Possible admin folder
+|   /adm/index.php: Possible admin folder
+|   /adm.php: Possible admin folder
+|   /affiliate.php: Possible admin folder
+|   /adm_auth.php: Possible admin folder
+|   /memberadmin.php: Possible admin folder
+|   /administratorlogin.php: Possible admin folder
+|   /account.cfm: Possible admin folder
+|   /admin/account.cfm: Possible admin folder
+|   /admin/index.cfm: Possible admin folder
+|   /admin/login.cfm: Possible admin folder
+|   /admin/admin.cfm: Possible admin folder
+|   /admin.cfm: Possible admin folder
+|   /admin/admin_login.cfm: Possible admin folder
+|   /admin_login.cfm: Possible admin folder
+|   /adminpanel.cfm: Possible admin folder
+|   /admin/controlpanel.cfm: Possible admin folder
+|   /admincontrol.cfm: Possible admin folder
+|   /panel-administracion/login.cfm: Possible admin folder
+|   /admin/cp.cfm: Possible admin folder
+|   /pages/admin/admin-login.cfm: Possible admin folder
+|   /admincp/index.cfm: Possible admin folder
+|   /admincp/login.cfm: Possible admin folder
+|   /admin_area/admin.cfm: Possible admin folder
+|   /admin_area/login.cfm: Possible admin folder
+|   /moderator/login.cfm: Possible admin folder
+|   /administrator/login.cfm: Possible admin folder
+|   /moderator.cfm: Possible admin folder
+|   /modelsearch/index.cfm: Possible admin folder
+|   /panel-administracion/admin.cfm: Possible admin folder
+|   /adm/admloginuser.cfm: Possible admin folder
+|   /adm.cfm: Possible admin folder
+|   /adm_auth.cfm: Possible admin folder
+|   /administratorlogin.cfm: Possible admin folder
+|   /webadmin.cfm: Possible admin folder
+|   /webadmin/index.cfm: Possible admin folder
+|   /modelsearch/login.cfm: Possible admin folder
+|   /login.cfm: Possible admin folder
+|   /administrator.cfm: Possible admin folder
+|   /administrator/account.cfm: Possible admin folder
+|   /adminLogin.cfm: Possible admin folder
+|   /siteadmin/login.cfm: Possible admin folder
+|   /admin2/index.cfm: Possible admin folder
+|   /adm/index.cfm: Possible admin folder
+|   /admin_area/index.cfm: Possible admin folder
+|   /bb-admin/index.cfm: Possible admin folder
+|   /bb-admin/login.cfm: Possible admin folder
+|   /bb-admin/admin.cfm: Possible admin folder
+|   /siteadmin/index.cfm: Possible admin folder
+|   /memberadmin.cfm: Possible admin folder
+|   /admin2/login.cfm: Possible admin folder
+|   /admloginuser.cfm: Possible admin folder
+|   /admincontrol/login.cfm: Possible admin folder
+|   /administrator/index.cfm: Possible admin folder
+|   /modelsearch/admin.cfm: Possible admin folder
+|   /panel-administracion/index.cfm: Possible admin folder
+|   /adminarea/login.cfm: Possible admin folder
+|   /adminarea/admin.cfm: Possible admin folder
+|   /adminarea/index.cfm: Possible admin folder
+|   /admin/adminLogin.cfm: Possible admin folder
+|   /webadmin/login.cfm: Possible admin folder
+|   /webadmin/admin.cfm: Possible admin folder
+|   /user.cfm: Possible admin folder
+|   /controlpanel.cfm: Possible admin folder
+|   /moderator/admin.cfm: Possible admin folder
+|   /cp.cfm: Possible admin folder
+|   /admin-login.cfm: Possible admin folder
+|   /admin/admin-login.cfm: Possible admin folder
+|   /admin/home.cfm: Possible admin folder
+|   /adm1n/: Possible admin folder
+|   /4dm1n/: Possible admin folder
+|   /account.asp: Possible admin folder
+|   /admin/account.asp: Possible admin folder
+|   /admin/index.asp: Possible admin folder
+|   /admin/login.asp: Possible admin folder
+|   /admin/admin.asp: Possible admin folder
+|   /admin_area/admin.asp: Possible admin folder
+|   /admin_area/login.asp: Possible admin folder
+|   /admin_area/index.asp: Possible admin folder
+|   /bb-admin/index.asp: Possible admin folder
+|   /bb-admin/login.asp: Possible admin folder
+|   /bb-admin/admin.asp: Possible admin folder
+|   /admin/home.asp: Possible admin folder
+|   /admin/controlpanel.asp: Possible admin folder
+|   /admin.asp: Possible admin folder
+|   /pages/admin/admin-login.asp: Possible admin folder
+|   /admin/admin-login.asp: Possible admin folder
+|   /admin-login.asp: Possible admin folder
+|   /admin/cp.asp: Possible admin folder
+|   /cp.asp: Possible admin folder
+|   /administrator/account.asp: Possible admin folder
+|   /administrator.asp: Possible admin folder
+|   /login.asp: Possible admin folder
+|   /modelsearch/login.asp: Possible admin folder
+|   /moderator.asp: Possible admin folder
+|   /moderator/login.asp: Possible admin folder
+|   /administrator/login.asp: Possible admin folder
+|   /moderator/admin.asp: Possible admin folder
+|   /controlpanel.asp: Possible admin folder
+|   /user.asp: Possible admin folder
+|   /admincp/login.asp: Possible admin folder
+|   /admincontrol.asp: Possible admin folder
+|   /adminpanel.asp: Possible admin folder
+|   /webadmin.asp: Possible admin folder
+|   /webadmin/index.asp: Possible admin folder
+|   /webadmin/admin.asp: Possible admin folder
+|   /webadmin/login.asp: Possible admin folder
+|   /admin/admin_login.asp: Possible admin folder
+|   /admin_login.asp: Possible admin folder
+|   /panel-administracion/login.asp: Possible admin folder
+|   /adminLogin.asp: Possible admin folder
+|   /admin/adminLogin.asp: Possible admin folder
+|   /home.asp: Possible admin folder
+|   /adminarea/index.asp: Possible admin folder
+|   /adminarea/admin.asp: Possible admin folder
+|   /adminarea/login.asp: Possible admin folder
+|   /panel-administracion/index.asp: Possible admin folder
+|   /panel-administracion/admin.asp: Possible admin folder
+|   /modelsearch/index.asp: Possible admin folder
+|   /modelsearch/admin.asp: Possible admin folder
+|   /administrator/index.asp: Possible admin folder
+|   /admincontrol/login.asp: Possible admin folder
+|   /adm/admloginuser.asp: Possible admin folder
+|   /admloginuser.asp: Possible admin folder
+|   /admin2.asp: Possible admin folder
+|   /admin2/login.asp: Possible admin folder
+|   /admin2/index.asp: Possible admin folder
+|   /adm/index.asp: Possible admin folder
+|   /adm.asp: Possible admin folder
+|   /adm_auth.asp: Possible admin folder
+|   /memberadmin.asp: Possible admin folder
+|   /administratorlogin.asp: Possible admin folder
+|   /siteadmin/login.asp: Possible admin folder
+|   /siteadmin/index.asp: Possible admin folder
+|   /account.aspx: Possible admin folder
+|   /admin/account.aspx: Possible admin folder
+|   /admin/index.aspx: Possible admin folder
+|   /admin/login.aspx: Possible admin folder
+|   /admin/admin.aspx: Possible admin folder
+|   /admin_area/admin.aspx: Possible admin folder
+|   /admin_area/login.aspx: Possible admin folder
+|   /admin_area/index.aspx: Possible admin folder
+|   /bb-admin/index.aspx: Possible admin folder
+|   /bb-admin/login.aspx: Possible admin folder
+|   /bb-admin/admin.aspx: Possible admin folder
+|   /admin/home.aspx: Possible admin folder
+|   /admin/controlpanel.aspx: Possible admin folder
+|   /admin.aspx: Possible admin folder
+|   /pages/admin/admin-login.aspx: Possible admin folder
+|   /admin/admin-login.aspx: Possible admin folder
+|   /admin-login.aspx: Possible admin folder
+|   /admin/cp.aspx: Possible admin folder
+|   /cp.aspx: Possible admin folder
+|   /administrator/account.aspx: Possible admin folder
+|   /administrator.aspx: Possible admin folder
+|   /login.aspx: Possible admin folder
+|   /modelsearch/login.aspx: Possible admin folder
+|_  /moderator.aspx: Possible admin folder
+| http-slowloris-check: 
+|   VULNERABLE:
+|   Slowloris DOS attack
+|     State: LIKELY VULNERABLE
+|     IDs:  CVE:CVE-2007-6750
+|       Slowloris tries to keep many connections to the target web server open and hold
+|       them open as long as possible.  It accomplishes this by opening connections to
+|       the target web server and sending a partial request. By doing so, it starves
+|       the http server's resources causing Denial Of Service.
+|       
+|     Disclosure date: 2009-09-17
+|     References:
+|       http://ha.ckers.org/slowloris/
+|_      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+| ssl-dh-params: 
+|   VULNERABLE:
+|   Diffie-Hellman Key Exchange Insufficient Group Strength
+|     State: VULNERABLE
+|       Transport Layer Security (TLS) services that use Diffie-Hellman groups
+|       of insufficient strength, especially those using one of a few commonly
+|       shared groups, may be susceptible to passive eavesdropping attacks.
+|     Check results:
+|       WEAK DH GROUP 1
+|             Cipher Suite: TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+|             Modulus Type: Safe prime
+|             Modulus Source: RFC2409/Oakley Group 2
+|             Modulus Length: 1024
+|             Generator Length: 8
+|             Public Key Length: 1024
+|     References:
+|_      https://weakdh.org
+5985/tcp  open  http                 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-server-header: Microsoft-HTTPAPI/2.0
+7676/tcp  open  java-message-service Java Message Service 301
+8009/tcp  open  ajp13                Apache Jserv (Protocol v1.3)
+8080/tcp  open  http                 Sun GlassFish Open Source Edition  4.0
+| http-litespeed-sourcecode-download: 
+| Litespeed Web Server Source Code Disclosure (CVE-2010-2333)
+|_/index.php source code:
+|_http-server-header: GlassFish Server Open Source Edition  4.0 
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+| http-enum: 
+|   /sdk/../../../../../../../etc/vmware/hostd/vmInventory.xml: Possible path traversal in VMWare (CVE-2009-3733)
+|   /sdk/%2E%2E/%2E%2E/%2E%2E/%2E%2E/%2E%2E/%2E%2E/%2E%2E/etc/vmware/hostd/vmInventory.xml: Possible path traversal in VMWare (CVE-2009-3733)
+|   /../../../../../../../../../../etc/passwd: Possible path traversal in URI
+|   /../../../../../../../../../../boot.ini: Possible path traversal in URI
+|_  ..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f/var/mobile/Library/AddressBook/AddressBook.sqlitedb: Possible iPhone/iPod/iPad generic file sharing app Directory Traversal (iOS)
+8181/tcp  open  ssl/intermapper?
+| ssl-dh-params: 
+|   VULNERABLE:
+|   Diffie-Hellman Key Exchange Insufficient Group Strength
+|     State: VULNERABLE
+|       Transport Layer Security (TLS) services that use Diffie-Hellman groups
+|       of insufficient strength, especially those using one of a few commonly
+|       shared groups, may be susceptible to passive eavesdropping attacks.
+|     Check results:
+|       WEAK DH GROUP 1
+|             Cipher Suite: TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+|             Modulus Type: Safe prime
+|             Modulus Source: RFC2409/Oakley Group 2
+|             Modulus Length: 1024
+|             Generator Length: 8
+|             Public Key Length: 1024
+|     References:
+|_      https://weakdh.org
+8383/tcp  open  http                 Apache httpd
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+| http-slowloris-check: 
+|   VULNERABLE:
+|   Slowloris DOS attack
+|     State: LIKELY VULNERABLE
+|     IDs:  CVE:CVE-2007-6750
+|       Slowloris tries to keep many connections to the target web server open and hold
+|       them open as long as possible.  It accomplishes this by opening connections to
+|       the target web server and sending a partial request. By doing so, it starves
+|       the http server's resources causing Denial Of Service.
+|       
+|     Disclosure date: 2009-09-17
+|     References:
+|       http://ha.ckers.org/slowloris/
+|_      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-6750
+|_http-server-header: Apache
+9200/tcp  open  elasticsearch        Elastic elasticsearch 1.1.1
+| http-jsonp-detection: 
+| The following JSONP endpoints were detected: 
+|_/	Completely controllable from URL
+| vulners: 
+|   cpe:/a:elasticsearch:elasticsearch:1.1.1: 
+|     	E834820B-9821-5C48-ADF1-0663BF7FA8E7	10.0	https://vulners.com/githubexploit/E834820B-9821-5C48-ADF1-0663BF7FA8E7	*EXPLOIT*
+|     	CNVD-2015-04938	9.8	https://vulners.com/cnvd/CNVD-2015-04938
+|     	6743B639-814F-5EB2-AF10-43FAB069331D	9.8	https://vulners.com/githubexploit/6743B639-814F-5EB2-AF10-43FAB069331D	*EXPLOIT*
+|     	VERACODE:50186	7.5	https://vulners.com/veracode/VERACODE:50186
+|     	1337DAY-ID-23928	7.5	https://vulners.com/zdt/1337DAY-ID-23928	*EXPLOIT*
+|     	CNVD-2021-59131	6.5	https://vulners.com/cnvd/CNVD-2021-59131
+|     	CNVD-2020-49699	6.5	https://vulners.com/cnvd/CNVD-2020-49699
+|     	PACKETSTORM:133964	5.0	https://vulners.com/packetstorm/PACKETSTORM:133964	*EXPLOIT*
+|     	MSF:AUXILIARY-SCANNER-HTTP-ELASTICSEARCH_TRAVERSAL-	5.0	https://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-ELASTICSEARCH_TRAVERSAL-	*EXPLOIT*
+|     	EXPLOITPACK:ADF9DD1B9AD382868118E72783DF96AD	5.0	https://vulners.com/exploitpack/EXPLOITPACK:ADF9DD1B9AD382868118E72783DF96AD	*EXPLOIT*
+|     	EDB-ID:38383	5.0	https://vulners.com/exploitdb/EDB-ID:38383	*EXPLOIT*
+|     	E-536	5.0	https://vulners.com/dsquare/E-536	*EXPLOIT*
+|     	CVE-2015-5531	5.0	https://vulners.com/cve/CVE-2015-5531
+|     	1337DAY-ID-24345	5.0	https://vulners.com/zdt/1337DAY-ID-24345	*EXPLOIT*
+|     	CNVD-2021-03548	4.8	https://vulners.com/cnvd/CNVD-2021-03548
+|     	PACKETSTORM:131718	4.3	https://vulners.com/packetstorm/PACKETSTORM:131718	*EXPLOIT*
+|     	EXPLOITPACK:C495535BB475BBDF733BEC03D1BDE040	4.3	https://vulners.com/exploitpack/EXPLOITPACK:C495535BB475BBDF733BEC03D1BDE040	*EXPLOIT*
+|     	EDB-ID:37054	4.3	https://vulners.com/exploitdb/EDB-ID:37054	*EXPLOIT*
+|     	CVE-2015-3337	4.3	https://vulners.com/cve/CVE-2015-3337
+|     	CVE-2014-6439	4.3	https://vulners.com/cve/CVE-2014-6439
+|     	CNVD-2020-60336	3.5	https://vulners.com/cnvd/CNVD-2020-60336
+|     	VERACODE:27647	3.1	https://vulners.com/veracode/VERACODE:27647
+|_    	1337DAY-ID-23650	0.0	https://vulners.com/zdt/1337DAY-ID-23650	*EXPLOIT*
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+49152/tcp open  msrpc                Microsoft Windows RPC
+49153/tcp open  msrpc                Microsoft Windows RPC
+49154/tcp open  msrpc                Microsoft Windows RPC
+49155/tcp open  msrpc                Microsoft Windows RPC
+49176/tcp open  java-rmi             Java RMI
+MAC Address: 08:00:27:52:EB:1D (Oracle VirtualBox virtual NIC)
+Service Info: OSs: Windows, Windows Server 2008 R2 - 2012; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_samba-vuln-cve-2012-1182: NT_STATUS_ACCESS_DENIED
+| smb-vuln-ms17-010: 
+|   VULNERABLE:
+|   Remote Code Execution vulnerability in Microsoft SMBv1 servers (ms17-010)
+|     State: VULNERABLE
+|     IDs:  CVE:CVE-2017-0143
+|     Risk factor: HIGH
+|       A critical remote code execution vulnerability exists in Microsoft SMBv1
+|        servers (ms17-010).
+|           
+|     Disclosure date: 2017-03-14
+|     References:
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-0143
+|       https://technet.microsoft.com/en-us/library/security/ms17-010.aspx
+|_      https://blogs.technet.microsoft.com/msrc/2017/05/12/customer-guidance-for-wannacrypt-attacks/
+|_smb-vuln-ms10-054: false
+|_smb-vuln-ms10-061: NT_STATUS_ACCESS_DENIED
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri May  1 13:07:08 2026 -- 2 IP addresses (2 hosts up) scanned in 645.10 seconds

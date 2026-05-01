@@ -1,0 +1,239 @@
+[
+  {
+    "ip": "192.168.56.2",
+    "ports": [
+      {
+        "port": 7680,
+        "service": "pando-pub"
+      }
+    ]
+  },
+  {
+    "ip": "192.168.56.30",
+    "ports": [
+      {
+        "port": 21,
+        "service": "ftp"
+      },
+      {
+        "port": 22,
+        "service": "ssh"
+      },
+      {
+        "port": 80,
+        "service": "http"
+      },
+      {
+        "port": 135,
+        "service": "msrpc"
+      },
+      {
+        "port": 139,
+        "service": "netbios-ssn"
+      },
+      {
+        "port": 445,
+        "service": "microsoft-ds"
+      },
+      {
+        "port": 1617,
+        "service": "nimrod-agent"
+      },
+      {
+        "port": 3306,
+        "service": "mysql"
+      },
+      {
+        "port": 3389,
+        "service": "ms-wbt-server"
+      },
+      {
+        "port": 3700,
+        "service": "lrs-paging"
+      },
+      {
+        "port": 4848,
+        "service": "appserv-http"
+      },
+      {
+        "port": 5985,
+        "service": "wsman"
+      },
+      {
+        "port": 7676,
+        "service": "imqbrokerd"
+      },
+      {
+        "port": 8009,
+        "service": "ajp13"
+      },
+      {
+        "port": 8020,
+        "service": "intu-ec-svcdisc"
+      },
+      {
+        "port": 8027,
+        "service": "papachi-p2p-srv"
+      },
+      {
+        "port": 8080,
+        "service": "http-proxy"
+      },
+      {
+        "port": 8181,
+        "service": "intermapper"
+      },
+      {
+        "port": 8282,
+        "service": "libelle"
+      },
+      {
+        "port": 8383,
+        "service": "m2mservices"
+      },
+      {
+        "port": 8484,
+        "service": ""
+      },
+      {
+        "port": 8585,
+        "service": ""
+      },
+      {
+        "port": 8686,
+        "service": "sun-as-jmxrmi"
+      },
+      {
+        "port": 9200,
+        "service": "wap-wsp"
+      },
+      {
+        "port": 9300,
+        "service": "vrace"
+      },
+      {
+        "port": 47001,
+        "service": "winrm"
+      },
+      {
+        "port": 49152,
+        "service": ""
+      },
+      {
+        "port": 49153,
+        "service": ""
+      },
+      {
+        "port": 49154,
+        "service": ""
+      },
+      {
+        "port": 49155,
+        "service": ""
+      },
+      {
+        "port": 49176,
+        "service": ""
+      },
+      {
+        "port": 49177,
+        "service": ""
+      },
+      {
+        "port": 49178,
+        "service": ""
+      },
+      {
+        "port": 49212,
+        "service": ""
+      },
+      {
+        "port": 49260,
+        "service": ""
+      },
+      {
+        "port": 49261,
+        "service": ""
+      },
+      {
+        "port": 49279,
+        "service": ""
+      },
+      {
+        "port": 49284,
+        "service": ""
+      },
+      {
+        "port": 49285,
+        "service": ""
+      },
+      {
+        "port": 49286,
+        "service": ""
+      }
+    ]
+  },
+  {
+    "ip": "192.168.56.100",
+    "ports": []
+  },
+  {
+    "ip": "192.168.56.104",
+    "ports": [
+      {
+        "port": 21,
+        "service": "ftp"
+      },
+      {
+        "port": 22,
+        "service": "ssh"
+      },
+      {
+        "port": 80,
+        "service": "http"
+      },
+      {
+        "port": 445,
+        "service": "microsoft-ds"
+      },
+      {
+        "port": 631,
+        "service": "ipp"
+      },
+      {
+        "port": 3306,
+        "service": "mysql"
+      },
+      {
+        "port": 3500,
+        "service": "rtmp-port"
+      },
+      {
+        "port": 6697,
+        "service": "ircs-u"
+      },
+      {
+        "port": 8080,
+        "service": "http-proxy"
+      }
+    ]
+  },
+  {
+    "ip": "192.168.56.10",
+    "ports": [
+      {
+        "port": 22,
+        "service": "ssh"
+      }
+    ]
+  },
+  {
+    "ip": "192.168.56.102",
+    "ports": [
+      {
+        "port": 22,
+        "service": "ssh"
+      }
+    ]
+  }
+]
